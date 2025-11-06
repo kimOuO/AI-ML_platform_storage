@@ -1,0 +1,10 @@
+# .gitignore for 6G_DP_storage
+# Ignore the installer archive and generated config files shown in the screenshot
+Out-of-the-box_Software/harbor-offline-installer-*.tgz
+Out-of-the-box_Software/servers.json
+
+# Ignore harbor directory (contains configs, certs, etc. — often not for git)
+Out-of-the-box_Software/harbor/
+
+# Optional: ignore any other large archives placed in Out-of-the-box_Software
+Out-of-the-box_Software/*.tgz
